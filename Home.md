@@ -1,2 +1,3 @@
-Welcome to the cucumber-performance wiki!
-[Getting started](https://github.com/mpinardi/cucumber-performance/wiki/GettingStarted/)
+Welcome to the cucumber-perf wiki!
+
+[Getting started](https://github.com/mpinardi/cucumber-performance/wiki/Getting-Started)
