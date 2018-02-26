@@ -1,11 +1,3 @@
-## Prerequisites
-io.cucumber cucumber-core
-```
-<dependency>
-    <groupId>io.cucumber</groupId>
-    <artifactId>cucumber-core</artifactId>
-    <version>2.3.1</version>
-</dependency>
 ```
 ## Installing
 Maven:
