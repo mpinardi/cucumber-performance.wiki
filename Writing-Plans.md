@@ -1,7 +1,7 @@
 Cucumber Perf uses configuration files called **Plans** which are parsed using a language called **Salad**.
 
 ### Plans
-Each Plan starts with a title line and options description:
+Each Plan starts with a title line and optional description:
 ```
 Plan: Base Line tests
       These are our common base line scenarios.
@@ -11,8 +11,8 @@ Plan: Base Line tests
 Plans provide a way to describe multiple performance tests called **Simulations**.
 
 ### Simulations
-Simulations are the performance/load tests you wish to run and they provide Cucumber Perf with a execution plan.
-All simulations start with a title which is used to track its progress and contain a optional description.
+Simulations are the performance/load tests you wish to run and they provide Cucumber Perf with an execution plan.
+All simulations start with a title which is used to track its progress and may contain an optional description.
 ```
 Simulation: Base line 1
             My options description ...
@@ -53,14 +53,14 @@ Time: 00:00:30
 RampUp: 00:00:10
 RampDown: 00:00:10
 ```
-All simulations contain specification for which cucumber features to run.
-These specifications are called **Groups**.
 
 Both types of simulations can have the following options.
 1. Random Wait
 ```RandomWait: 00:00:02```
 >Description: a optional random wait mean for before thread runs tests. Threads will wait between +-50% of this mean
 
+All simulations contain specification for which cucumber features to run.
+These specifications are called **Groups**.
 ### Groups
 A group starts with the the name of a feature to run.
 **Group MyFeature.Feature**
