@@ -10,7 +10,8 @@ Maven:
 ## Running Cucumber-Perf
 There are 4 ways you can run a test in Cucumber-Perf
 1. Run from the Command line:
-Create your main:
+
+Create your main.
 ```
 import cucumber.api.perf.cli.Main;
 public class Test {
@@ -35,6 +36,7 @@ public class Test {
 ```
 Build your jar and run from command line.
 Your command line options can mix (and is expected to mix) cucumber cli options with cucumber-perf cli options.
+
 Example:
 ```
 java test.jar plans=src/test/java/resources "tags=not @skip" -g steps src/test/java/resources
