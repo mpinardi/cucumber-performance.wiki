@@ -1,6 +1,6 @@
 Welcome to the cucumber-perf wiki!
 1. Installing Cucumber Perf
-Maven:
+>Maven:
 ```
 <dependency>
   <groupId>com.github.mpinardi</groupId>
