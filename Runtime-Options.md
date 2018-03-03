@@ -2,21 +2,26 @@
 ### Display Plugins
 1. Null Display
    > This is the default display plugin. No output will be made to console.
-   Example: null_display
+   
+   > **Example:** null_display
 2. Detail Display
    > This plugin will write out a single line summary of execution.
-     Example: detail_display
+   
+   > **Example:** detail_display
 ### Summary Plugins
 1. Null Summary
    > No output will be made to console.
-   Example: null_display
+   
+   > **Example:** null_display
 2. Default Summary
    > Prints out a complete report for each simulation executed. This is the default.
-     Example: default_summary
+   
+   > **Example:** default_summary
 ### Formatter Plugins
 1. Junit Formatter
    > Creates a junit report for each scenario
-   Example: junir:target/junit-report.xml
+   
+   > **Example:** junit:target/junit-report.xml
 
 ## Cucumber
 There are a few options in cucumber that will cause issues with Cucumber Perf.
