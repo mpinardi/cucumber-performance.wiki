@@ -86,6 +86,7 @@ Count: 10
 	|changed value 2|
 ```
 >Description: **Optional** Slices are Cucumber perf's version of data tables. But unlike Cucumber data tables they replace regular "parameters" and and can be used more then once. The first line is the Cucumber parameter to replace (this is the value as it appears in the Cucumber Scenario). All lines after are the replacement values to use. Just like Cucumber data tables you can have as many columns and rows as you want.
+**Note:** Slices can not be used to replace Scenario Outline examples.
 
 ## Full example:
 Here is an example plan
