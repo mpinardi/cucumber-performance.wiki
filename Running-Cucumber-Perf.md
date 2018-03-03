@@ -1,12 +1,3 @@
-## Installing
-Maven:
-```
-<dependency>
-  <groupId>com.github.mpinardi</groupId>
-  <artifactId>cucumber-perf</artifactId>
-  <version>0.9.0</version>
-</dependency>
-```
 ## Running Cucumber-Perf
 There are 4 ways you can run a test in Cucumber-Perf
 1. Run from the Command line:
