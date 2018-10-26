@@ -6,7 +6,7 @@ Welcome to the cucumber-perf wiki!
    <dependency>
      <groupId>com.github.mpinardi</groupId>
      <artifactId>cucumber-perf</artifactId>
-     <version>1.1.1</version>
+     <version>1.2.0</version>
    </dependency>
    ```
    Also remember that Cucumber is required for cucumber-performance to operate.
