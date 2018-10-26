@@ -18,11 +18,18 @@
    
    > **Example:** default_summary
 ### Formatter Plugins
-1. Junit Formatter
+1. SummaryText Formatter
+   > Creates a file with the text from the default summary.
+   
+   > **Example:** summary_text:file://C:/test/summary
+2. Junit Formatter
    > Creates a junit report for each scenario
    
    > **Example:** junit:target/junit-report.xml
-
+3. Chartpoints Formatter
+   > Creates a csv file with points for creating charts.
+ 
+   > **Example:** chart_points:file://C:/test/chartpoints
 ## Cucumber
 There are a few options in cucumber that will cause issues with Cucumber Perf.
 1. Progress Reporter
