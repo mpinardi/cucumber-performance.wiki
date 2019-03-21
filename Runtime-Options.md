@@ -30,9 +30,17 @@
    > Creates a csv file with points for creating charts.
  
    > **Example:** chart_points:file://C:/test/chartpoints
+4. Summary Text Formatter
+   > Creates a txt file with the results summary.
+ 
+   > **Example:** summary_text:file://C:/test/chartpoints
 ## Cucumber
 There are a few options in cucumber that will cause issues with Cucumber Perf.
 1. Progress Reporter
    >This plugin writes out a character for the completion of each scenario.
     Because of this behavior Display Plugins in Cucumber Perf are disabled on use.
     This plugin can be useful if you want to run tests from eclipse and verify progress.
+1. Summary Printer
+   >This plugin write out a summary of results for each feature completion.
+    Since Cucumber-perf is running many features this can become quite ugly.
+
