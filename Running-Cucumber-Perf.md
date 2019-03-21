@@ -1,6 +1,11 @@
 ## Running Cucumber-Perf
-There are 4 ways you can run a test in Cucumber-Perf
-1. Run from the Command line:
+There are multiple ways you can run a test in Cucumber-Perf
+
+**1. Run from the Command line:**
+
+java -cp "paths to cucumber-perf and cucumber" cucumber.api.perf.cli.Main  [cuke options]  [cuke perf options]
+
+**2. Create your own executable**
 
 Create your main.
 ```
@@ -32,7 +37,7 @@ Example:
 ```
 java test.jar plans=src/test/java/resources "tags=not @skip" -g steps src/test/java/resources
 ```
-2. Use Annotations
+a. Use Annotations
 You can pass in a class that contains both cucumber and cucumber-perf annotations.
 ```
 @CucumberOptions(
@@ -50,7 +55,7 @@ public class Test {
         }
 }
 ```
-3. Pass in runtime options
+b. Pass in runtime options
 The run time options must contain both cucumber and cucumber-perf options
 ```
 public class Test {
@@ -65,4 +70,4 @@ public class Test {
         }
 }
 ```
-4. Or any combination of the 3 above
+c. Or any combination of the 3 above
