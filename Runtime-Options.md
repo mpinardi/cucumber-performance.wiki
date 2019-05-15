@@ -40,7 +40,10 @@ There are a few options in cucumber that will cause issues with Cucumber Perf.
    >This plugin writes out a character for the completion of each scenario.
     Because of this behavior Display Plugins in Cucumber Perf are disabled on use.
     This plugin can be useful if you want to run tests from eclipse and verify progress.
+   
+   >To disable pass in cucumber plugin "cucumber.formatter.NullFormatter"
 1. Summary Printer
    >This plugin write out a summary of results for each feature completion.
     Since Cucumber-perf is running many features this can become quite ugly.
 
+   >To disable pass in cucumber plugin "null_summary"
