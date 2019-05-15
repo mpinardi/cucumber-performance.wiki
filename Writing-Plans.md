@@ -89,7 +89,7 @@ Count: 10
 **Note:** Slices can not be used to replace Scenario Outline examples.
 
 ## Full example:
-Here is an example plan
+**File:** "test.plan"
 ```
 Plan: test
 Simulation: simulation 1
