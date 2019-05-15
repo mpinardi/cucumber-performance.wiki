@@ -15,7 +15,7 @@
    <dependency>
      <groupId>com.github.mpinardi</groupId>
      <artifactId>cucumber-perf</artifactId>
-     <version>1.3.0</version>
+     <version>1.3.1</version>
    </dependency>
    ```
  **2. [Writing a plan](https://github.com/mpinardi/cucumber-performance/wiki/Writing-Plans)**
