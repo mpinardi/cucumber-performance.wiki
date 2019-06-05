@@ -18,6 +18,14 @@
    
    > **Example:** default_summary
 ### Formatter Plugins
+  These support postfix's for file names. 
+  The | char separates the path from the postfix.
+
+  A auto incremented number with padding is supported:
+  > format: #[PADDING_ZEROS][START_NUM] example: #0001
+
+  Time stamps are also supported:
+  > format: @[JAVA_DATE_FORMAT] example: @HHmmss
 1. SummaryText Formatter
    > Creates a file with the text from the default summary.
    
