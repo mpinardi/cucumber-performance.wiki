@@ -10,7 +10,7 @@
      <version>1.2.1</version>
    </dependency>
    ```
-   **b. For cucumber version 4.x using maven**
+   **b. For cucumber version 4.0 to 4.2 using maven**
    ```
    <dependency>
      <groupId>com.github.mpinardi</groupId>
