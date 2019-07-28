@@ -6,7 +6,7 @@ java -cp "paths to cucumber-perf and cucumber" cucumber.api.perf.cli.Main  [cuke
 
 Example:
 ```
-java -cp "*.jar;1.3.0/*" cucumber.api.perf.cli.Main
+java -cp "*.jar;2.1.0/*" cucumber.api.perf.cli.Main
 ```
 
 ## 2. Create your own executable
