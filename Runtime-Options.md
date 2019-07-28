@@ -1,11 +1,13 @@
 ## Cucumber Perf
 ### Display Plugins
 1. Null Display
-   > This is the default display plugin. No output will be made to console.
+   
+   This is the default display plugin. No output will be made to console.
    
    > **Example:** null_display
 2. Detail Display
-   > This plugin will write out a single line summary of execution.
+   
+   This plugin will write out a single line summary of execution.
    
    > **Example:** detail_display
 ### Summary Plugins
@@ -27,21 +29,38 @@
   Time stamps are also supported:
   > format: @[JAVA_DATE_FORMAT] example: @HHmmss
 1. SummaryText Formatter
-   > Creates a file with the text from the default summary.
+   
+   Creates a file with the text from the default summary.
    
    > **Example:** summary_text:file://C:/test/summary
 2. Junit Formatter
-   > Creates a junit report for each scenario
+   
+   Creates a junit report for each scenario
    
    > **Example:** junit:target/junit-report.xml
 3. Chartpoints Formatter
-   > Creates a csv file with points for creating charts.
+   
+   Creates a csv file with points for creating charts.
  
    > **Example:** chart_points:file://C:/test/chartpoints
+   
+   This can also take a number as an option. Which is the number of points to calculate (with a default of 20).
+  
+   > **Example:** chart_points:file://C:/test/chartpoints:50
 4. Summary Text Formatter
-   > Creates a txt file with the results summary.
- 
+   
+   Creates a file with the results summary.
+
    > **Example:** summary_text:file://C:/test/chartpoints
+4. Logger Formatter
+   
+   Creates and logs to a file.
+
+   > **Example:** logger:file://C:/test/log.json
+
+   Can also process an existing log file. This was also run any other formatter's after processing the file.
+
+   > **Example:** logger:file://C:/test/log.json:file://C:/test/oldlog.json
 ## Cucumber
 There are a few options in cucumber that will cause issues with Cucumber Perf.
 1. Progress Reporter
