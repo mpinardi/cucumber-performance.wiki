@@ -3,8 +3,6 @@
   **1. Installing Cucumber Perf**
 
    **a. For cucumber version 4.5.0 to 4.7.0 using maven**
-
-   **Coming soon!**
    ```
    <dependency>
      <groupId>com.github.mpinardi</groupId>
