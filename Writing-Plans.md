@@ -62,9 +62,26 @@ Both types of simulations can have the following options.
 All simulations contain specification for which cucumber features to run.
 These specifications are called **Groups**.
 ### Groups
-A group starts with the the name of a feature to run.
-**Group MyFeature.Feature**
->Description: Groups must have feature name. But they do not require the fully qualified name.
+A group must contain the name of a feature or cucumber tags to use for that group.
+
+**Feature Name**
+
+The name of the feature to run. Does not require a fully qualified name.
+>Example: Group MyFeature.Feature
+
+**Cucumber Tag**
+
+The cucumber tags to use when configuring a group.
+Can be a single tag
+>**Example:** Group @onlymyfeature
+
+Or with cucumber operators
+>**Example:** Group @onlymyfeature or @myotherfeature
+
+Or as a list which acts as a 'and' operator
+>**Example:** Group @onlymyfeature,@myotherfeature
+
+**Parameters**
 
 Each group is made up of the following required and optional parameters.
 1. Runners:
@@ -109,7 +126,7 @@ RandomWait: 00:00:02
 
 #Will run all groups for the period below
 Simulation Period: simulation 2 period
-Group test.feature
+Group @mytag
 	|value out|
 	|changed value |
 		Threads: 5
