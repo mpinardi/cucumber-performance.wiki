@@ -1,5 +1,7 @@
 Cucumber Perf uses configuration files called **Plans** which are parsed using a language called **Salad**.
 
+These files should have the extension _*.plan_ just as Cucumber features use the extension _*.feature_.
+
 ### Plans
 Each Plan starts with a title line and optional description:
 ```
