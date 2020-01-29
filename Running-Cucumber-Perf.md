@@ -2,11 +2,11 @@ There are multiple ways you can run a test in Cucumber-Perf
 
 ## 1. Run from the Command line:
 
-java -cp "paths to cucumber-perf and cucumber" cucumber.api.perf.cli.Main  [cuke options]  [cuke perf options]
+java -cp "paths to cucumber-perf and cucumber" cucumber.perf.api.cli.Main  [cuke options]  [cuke perf options]
 
 Example:
 ```
-java -cp "*.jar;2.1.0/*" cucumber.api.perf.cli.Main
+java -cp "*.jar;2.1.1/*" cucumber.perf.api.cli.Main
 ```
 
 ## 2. Create your own executable
