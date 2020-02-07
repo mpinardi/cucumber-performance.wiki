@@ -2,12 +2,12 @@
 
   **1. Installing Cucumber Perf**
 
-   **a. For cucumber version 4.5.0 to 4.7.0 using maven**
+   **a. For cucumber version 4.5.0 to 4.8.0 using maven**
    ```
    <dependency>
      <groupId>com.github.mpinardi</groupId>
      <artifactId>cucumber-perf</artifactId>
-     <version>2.1.0</version>
+     <version>2.1.1</version>
    </dependency>
    ```
    **b. For cucumber version 4.3.0 to 4.3.1 using maven**
