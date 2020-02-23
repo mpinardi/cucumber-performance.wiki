@@ -1,6 +1,23 @@
 ## Cucumber Perf
 ### Plugin Basics
-    TBD
+
+  Cucumber Performance supports a number of output and processing plugins. This functions similar to [Cucumber plugins](https://cucumber.io/docs/cucumber/reporting/) with a few notable differences.
+
+* Multiple Options: Each plugin can take up to two arguments. The first can be any number of class types. While the second is a array of string options. This is declared by adding a second colon following the plugins argument.
+
+    * > **Example:** myplugin:argument1:option1,option2,..
+               or myplugin:argument1:{option1,option2,..}
+* Post Fixes: Certain formatter plugins support adding dynamic post fix's to the name of a output file. See the formatter plugins section for details.
+* Statistics plugins: Certain plugins can be added to your execution that provide new statistics at the end of your test.
+
+You can add a plugin to your test with the plugin flag _"plugin="_ or _"pg="_
+
+> **Example:** pg=default_summary
+
+Also like Cucumber you can add any number of user created plugins. Just make sure that the plugin is in your class path and use the full class name as the id.
+
+> **Example:** pg=test.my.class
+
 ### Statistics
 1. **Statistics**
     
@@ -12,9 +29,19 @@
    
    You can now specify extra statistics to add to your output. These can be manually specified or passed to the statistics formatter by other plugins.
 
-   To manually specify plugins you can add a statistics formatter via the plugin options.
+   To manually specify statistics you can add a statistics creator via the plugin options.
 
    > **Example:** statistics:stdev,prctl:70
+
+2. **Standard Deviation**
+   Calculates the standard deviation for each group, scenario and step in your test run.
+
+    > **Example:** statistics:stdev
+3. **Percentile**
+   Calculates the the percentile for each group, scenario and step in your test run.
+   This plugin supports one option which is the percentage to use.
+
+   > **Example:** statistics:prctl:70,prctl:95.5
 ### Display Plugins
 1. **Null Display**
    
