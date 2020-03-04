@@ -52,3 +52,5 @@ More statistics can be added to any execution by including there name in the opt
 * **Standard Deviation:** The standard deviation for a population.
    * Population: All
    * Plugin Name: stddev, stdev
+
+You can also create and add your own statistic creator plugins!
