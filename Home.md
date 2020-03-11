@@ -6,5 +6,6 @@
 
  **3. [Running Cucumber Perf](https://github.com/mpinardi/cucumber-performance/wiki/Running-Cucumber-Perf)**
    * [Runtime Options](https://github.com/mpinardi/cucumber-performance/wiki/Runtime-Options)
- 
+   * [Plugins](https://github.com/mpinardi/cucumber-performance/wiki/Plugins)
+
 **4. [Statistics](https://github.com/mpinardi/cucumber-performance/wiki/Statistics)**
