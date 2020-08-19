@@ -5,7 +5,7 @@ Some statistics are also effected by disabling the strict option.
 
 By default all statistics are limited to passing tests only. 
 
-You can disable strict by passing a "--no-strict-stats"
+You can disable strict by passing a "no-strict" in the command line or set "strict = false" when using annotations.
 
 ## Statistic populations
 All statistics come from the execution duration of each group, scenario and step.
@@ -43,7 +43,7 @@ All statistics come from the execution duration of each group, scenario and step
    * Population: Group
 
 ## Additional Statistics
-More statistics can be added to any execution by including their name in the options of the [statistics formatter](https://github.com/mpinardi/cucumber-performance-js/wiki/Runtime-Options).
+More statistics can be added to any execution by including their name in the options of the [statistics formatter](https://github.com/mpinardi/cucumber-performance/wiki/Runtime-Options).
 
 * **Percentile:** The percentile for the desired percent.
    * Population: All
