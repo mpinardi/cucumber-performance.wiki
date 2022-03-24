@@ -5,7 +5,7 @@ Some statistics are also effected by disabling the strict option.
 
 By default all statistics are limited to passing tests only. 
 
-You can disable strict by passing a "no-strict" in the command line or set "strict = false" when using annotations.
+You can disable strict by passing a "_no-strict_" in the command line or set "_strict = false_" when using annotations.
 
 ## Statistic populations
 All statistics come from the execution duration of each group, scenario and step.
