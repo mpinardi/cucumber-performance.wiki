@@ -11,8 +11,8 @@ You can disable strict by passing a "no-strict" in the command line or set "stri
 All statistics come from the execution duration of each group, scenario and step.
 
 * **Group:** Is the duration of a group. 
-   * Each group is its own cucumber execution. So it contains time inside cucumber itself. 
-   * Also a group can be a single or multiple features. 
+   * Each group is its own cucumber execution. So this duration includes any overhead associated with running cucumber.
+   * A group can be a single or multiple features depending on how you configure your simulation.
    * Groups should not be considered a perfect representation of a system.
 * **Scenario:** Is the duration of a single scenario.
    * A scenario is a single cucumber scenario.
@@ -54,3 +54,4 @@ More statistics can be added to any execution by including their name in the opt
    * Plugin Name: stddev, stdev
 
 You can also create and add your own statistic creator plugins!
+* You add these to your statistics as you would any plugin pg=statistics:class.path.to.your.plugin
